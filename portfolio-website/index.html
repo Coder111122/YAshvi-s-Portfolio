@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yashvi - Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(1, 1, 25);
+            color: white;
+            font-family: 'poppins', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 50px;
+            background-color: rgb(5, 5, 53);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(125, 125, 253);
+            font-size: 1.02rem;
+        }
+
+        main hr {
+            border: 0;
+            background-color: #9c97f1;
+            height: 1.2px;
+            margin: 130px 0px;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 2% 0;
+
+        }
+
+        .firstsection .div {
+            width: 30%;
+        }
+
+        .leftSection {
+            font-size: 1.7rem;
+            margin: 80px 0;
+        }
+        .leftSection .btn {
+            padding: 12px; 
+            background: #4f175a;
+            color: white;
+            border: 2px solid white;
+            border-radius: 6px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .rightSection img {
+            width: 75%;
+            margin: 20px 0;
+        }
+
+        .purple {
+            color: rgb(178, 98, 252);
+        }
+        .text-gray{
+            color: gray;
+        }
+
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 2vh;
+        }
+        .secondSection .
+
+        #element {
+            color: rgb(173, 85, 255)
+        }
+        .secondSection .box{
+            background-color: white;
+            width: 80vw;
+            height: 2px;
+            margin: 56px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="left">Yashvi's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/"> Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstsection">
+            <div class="leftSection">
+                Hi,My name is <span class="purple">Yashvi</span>
+                <div> and I am a dedicated Web Developer with a strong focus on front-end development,UI design,and
+                    building meaningful web experirnces.I am a passionate in</div>
+                <span id="element"></span>
+                <br>
+                <br>
+                <button class="btn">Download Resume</button>
+                    <button class="btn">Visit Github</button>
+            </div>
+            <div class="rightSection">
+                <img src="bg.jpg" alt="">
+            </div>
+
+        </section>
+        <hr>
+        <section class="secondSection"></section>
+            <span class="text-gray">What I have done so far</span>
+             <h1>Work Experirnces</h1><br>
+             <h2>UI/UX Intern | SAM AI</h2><br>
+             <div>Designed wireframes, prototypes, and user interfaces for AI-based web applications.
+                 <br> user research and usability testing to improve user experience.
+                 <br>Collaborated with cross-functional teams to deliver responsive and user-centered designs.
+                <br>Created design systems and maintained consistency across product interfaces.</div><br>
+            <h2>AWS Cloud Computing Certification & Practical Training</h2><br>
+            <div>Acquired practical experience in designing, deploying, and managing cloud infrastructure on AWS.
+                <br>Worked with AWS services such as EC2, S3, IAM, VPC, and RDS to create scalable and secure cloud solutions.
+                <br>Applied cloud computing concepts including virtualization, networking, storage, and security in real-world scenarios.Acquired practical experience in designing, deploying, and managing cloud infrastructure on AWS.
+                <br>Applied cloud computing concepts including virtualization, networking, storage, and security in real-world scenarios.</div><br>
+                <h2>Web Development Intern | SAM AI</h2><br>
+                <div>Developed responsive web pages and interactive user interfaces.
+                    <br>Worked with HTML, CSS, JavaScript, and modern web development tools.
+                    <br>Collaborated with team members to build and optimize web applications.
+                    <br>Tested and debugged applications to improve performance and user experience.
+                    <br>Contributed to AI-based web projects by developing scalable and user-centric solutions.</div>
+             <div class="box">
+
+             </div>
+    </main>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web developer', 'UI/UX Designer', 'Web Designer', 'Cloud Computing'],
+            typeSpeed: 50,
+        });
+    </script>
+
+</body>
+
+</html>
